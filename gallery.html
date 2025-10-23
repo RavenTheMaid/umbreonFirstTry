@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="shortcut icon" href="./images/ball.png" type="image/x-icon">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+    </style>
+
+    <link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>umbreon</title>
+</head>
+
+
+
+
+<body>
+
+    <!-- outer container -->
+    <main class="outerContainer">
+        <!-- header logo + title -->
+        <header class="header">
+            <!-- <img id="logo" src="images/197.png" alt="umbreon logo"> -->
+            <h1 id="logoTitle">UMBREON</h1>
+            <h2 class="h2">coolest pokemon in existance</h2>
+
+        </header>
+
+        <nav>
+            <ul>
+                <li class="links">
+                    <a href="./index.html"> Home</a>
+                </li>
+
+                <li class="links">
+                    <a href="./gallery.html">Gallery</a>
+                </li>
+
+                <li class="links">
+                    <a href="./about.html"> About</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- intro area -->
+
+        <article class="galleryContainer">
+
+            <div class="thumbContainer">
+                <img src="./images/d797d9a3a08c6516aa77cf37e49846ae.jpg" class="img1" alt="umbreon staring" onclick="openModal(this)">
+            </div>
+
+
+            <div class="thumbContainer">
+                <img src="./images/Umbreon_anime-1038x576.png" class="img1" alt="umbreon staring" onclick="openModal(this)">
+            </div>
+
+
+            <div class="thumbContainer">
+                <img src="/images/pokemon-eevee-and-umbreon-pack.png" class="img1" alt="umbreon staring" onclick="openModal(this)">
+            </div>
+
+
+            <div class="thumbContainer">
+                <img src="./images/R.jpg" class="img1" alt="umbreon staring" onclick="openModal(this)">
+            </div>
+            <!-- <a href="./images/d797d9a3a08c6516aa77cf37e49846ae.jpg"> <img class="img1"
+                    src="./images/d797d9a3a08c6516aa77cf37e49846ae.jpg" alt="umbreon staring violently"></a>
+
+            <a href="./images/Umbreon_anime-1038x576.png"> <img class="img2" src="./images/Umbreon_anime-1038x576.png"
+                    alt="majestic umbreon"></a>
+
+            <a href=""> <img class="img3" src="./images/pokemon-eevee-and-umbreon-pack.png" alt="umbreon and eevee"></a>
+
+
+            <a href="./images/R.jpg"> <img class="img4" src="./images/R.jpg" alt="umbreon looking n stuff"> </a> -->
+
+            <!-- Fullscreen image modal -->
+            <div id="modal1" class="modal" onclick="this.style.display='none'">
+                <span class="close">
+                    &times;
+                </span>
+
+                <div class="modalContent">
+                    <img id="fullImg" alt="umbreon">
+                </div>
+
+            </div>
+
+        </article>
+
+        <footer>
+            <p class="gooby">
+                Site created by a gooby goober
+            </p>
+        </footer>
+
+    </main>
+</body>
+
+<script>
+    function openModal(item) {
+        document.getElementById("fullImg").src = item.src;
+        document.getElementById("modal1").style.display = "block";
+    }
+</script>
+
+</html>
